@@ -1,0 +1,9 @@
+date,channel,account,dimension,name,spend,value,conversions,http_status,stock,setting_issue
+2026-11-26,google,Synthetic Google Account,account,,65,130,3,,,
+2026-11-27,google,Synthetic Google Account,account,,55,110,2,,,
+2026-11-28,google,Synthetic Google Account,account,,70,175,4,,,
+2026-11-29,google,Synthetic Google Account,account,,100,250,5,,,
+2026-11-30,google,Synthetic Google Account,account,,120,360,6,,,
+2026-11-30,google,Synthetic Google Account,terms,"sample, no purchase",35,0,0,,,
+2026-11-30,google,Synthetic Google Account,products,Example product,60,270,8,404,0,
+2026-11-30,google,Synthetic Google Account,creatives,Unknown conversions,40,,,,,
